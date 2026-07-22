@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mensagem Especial</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: #ffffff;
+            border-radius: 20px;
+            padding: 35px 30px;
+            max-width: 550px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #d63384;
+            font-size: 22px;
+            margin-bottom: 25px;
+            line-height: 1.5;
+        }
+
+        .btn {
+            background-color: #ff6b81;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 107, 129, 0.4);
+        }
+
+        .btn:hover {
+            background-color: #ee5253;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 107, 129, 0.6);
+        }
+
+        .mensagem-oculta {
+            display: none;
+            margin-top: 30px;
+            padding-top: 25px;
+            border-top: 2px dashed #fecfef;
+            text-align: left;
+            animation: fadeIn 1s ease-in-out forwards;
+        }
+
+        .mensagem-oculta p {
+            color: #4a4a4a;
+            font-size: 15px;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .destaque {
+            color: #d63384;
+            font-weight: bold;
+            font-size: 19px;
+            text-align: center;
+            margin-bottom: 20px !important;
+        }
+
+        .final {
+            text-align: center;
+            font-weight: bold;
+            color: #ff6b81;
+            font-size: 17px;
+            margin-top: 20px;
+        }
+
+        .grupo-box {
+            margin-top: 25px;
+            padding: 15px;
+            background-color: #e8f5e9;
+            border-radius: 12px;
+            border: 1px dashed #25d366;
+            text-align: center;
+        }
+
+        .grupo-texto {
+            font-size: 14px !important;
+            color: #2e7d32 !important;
+            font-weight: bold;
+            margin-bottom: 10px !important;
+        }
+
+        .btn-whatsapp {
+            display: inline-block;
+            background-color: #25d366;
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-weight: bold;
+            font-size: 14px;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #128c7e;
+        }
+
+        .exclusivo-box {
+            margin-top: 25px;
+            padding: 12px;
+            background-color: #fff0f5;
+            border-radius: 12px;
+            border: 1px dashed #ff6b81;
+            text-align: center;
+        }
+
+        .exclusivo-texto {
+            font-size: 12px !important;
+            color: #888888 !important;
+            margin-bottom: 0 !important;
+            line-height: 1.5 !important;
+        }
+
+        .rodape {
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 1px solid #fecfef;
+            text-align: center;
+        }
+
+        .rodape p {
+            font-size: 13px !important;
+            color: #666666 !important;
+            margin-bottom: 5px !important;
+            line-height: 1.4 !important;
+        }
+
+        .rodape-autor {
+            font-weight: bold;
+            color: #d63384 !important;
+        }
+
+        .rodape-aviso {
+            font-style: italic;
+            color: #ff6b81 !important;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <!-- Texto Inicial -->
+        <h1>Parabéns! Se você baixou este aplicativo clique no botão abaixo e leia o que está escrito!</h1>
+
+        <!-- Botão -->
+        <button class="btn" onclick="revelarMensagem()">clique aqui após ler o texto</button>
+
+        <!-- Mensagem Oculta -->
+        <div id="mensagem" class="mensagem-oculta">
+            <p class="destaque">💖✨ Você é uma pessoa extraordinária e infinitamente importante para mim! ✨💖</p>
+            
+            <p>Se você chegou até aqui e baixou este aplicativo, saiba que isso não é por acaso! 🎁 Criei este espaço especial só para te lembrar do quanto a sua existência transforma o meu mundo em um lugar muito melhor. 🌟🌈</p>
+            
+            <p>Às vezes, na correria do dia a dia ⏳, a gente esquece de parar e dizer o quanto as pessoas de verdade fazem a diferença. ❤️ E você é exatamente assim: uma pessoa leve 🌸, com um coração gigante 💛, capaz de iluminar qualquer ambiente só com o seu sorriso! 😊✨</p>
+            
+            <p>Quero que você saiba que pode contar comigo para absolutamente tudo: 🤗 para comemorar cada uma das suas vitórias 🎉, para dividir os momentos alegres 😃 e até mesmo para segurar a sua mão nos dias mais difíceis e cansativos. 🤝💕 Sua felicidade e bem-estar sempre serão prioridades para mim!</p>
+            
+            <p>Obrigado(a) por cada conversa 💬, por cada risada compartilhada 🤣 e por simplesmente ser quem você é. A sua energia e o seu carinho tornam a vida muito mais leve e bonita! 💐🌻 Ter a sua companhia é um privilégio enorme.</p>
+            
+            <p>Nunca se esqueça do seu valor 💎, dos seus sonhos 🚀 e da força gigante que você carrega dentro de si. 💪⭐ O mundo fica mais bonito porque você está nele! 🌎❤️</p>
+            
+            <p class="final">✨ Que o seu dia seja repleto de sorrisos, paz e alegrias. Você merece o mundo! ✨🥰</p>
+
+            <!-- Convite para o Grupo do WhatsApp -->
+            <div class="grupo-box">
+                <p class="grupo-texto">💬 Aviso: você pode comentar sobre o que achou deste aplicativo ao entrar neste grupo abaixo👇👇👇👇</p>
+                <a href="https://chat.whatsapp.com/CspS6DLJDip1xLUaqsWkiO?s=cl&p=a&ilr=4&amv=2" target="_blank" class="btn-whatsapp">
+                    🟢 Entre no grupo clicando neste link
+                </a>
+            </div>
+
+            <!-- Rodapé Mini de Exclusividade -->
+            <div class="exclusivo-box">
+                <p class="exclusivo-texto">
+                    🔒 <i>Este é um app que você recebeu exclusivo para você.</i><br>
+                    🎉 <b>Parabéns! Você é uma das 5 pessoas que tem acesso a este aplicativo!</b>
+                </p>
+            </div>
+
+            <!-- Rodapé com Autor e Aviso -->
+            <div class="rodape">
+                <p class="rodape-autor">👨‍💻 Autor do aplicativo: Cauê Pietro 🚀✨</p>
+                <p class="rodape-aviso">📢 Aviso: isto é apenas o começo de tudo que você merece 🌟💖👑</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function revelarMensagem() {
+            var elemento = document.getElementById("mensagem");
+            elemento.style.display = "block";
+            
+            // Oculta o botão após clicar para dar destaque total ao texto
+            document.querySelector(".btn").style.display = "none";
+        }
+    </script>
+
+</body>
+</html>
